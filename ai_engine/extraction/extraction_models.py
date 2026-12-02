@@ -21,8 +21,7 @@ class PageExtraction:
 
 @dataclass
 class PDFExtractionResult:
-    file_name: str
-    file_size_bytes: int
+    file_name: str  
     page_count: int
     character_count: int
     word_count: int

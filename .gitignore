@@ -1,56 +1,43 @@
-
 # Python
 .venv/
 venv/
 __pycache__/
-*.py[cod]
+*.pyc
 .pytest_cache/
-.coverage
-htmlcov/
 
-# Environment and secrets
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-
-# Datasets and private documents
+# Datasets and generated indexes
 data/raw/
 data/processed/
 data/samples/
+data/database/
+data/uploads/
 data/evaluation/real_cv_annotations.json
-uploads/
 
 # Generated reports
 reports/*
 !reports/.gitkeep
 
-# Machine learning models
-*.pkl
-*.joblib
-*.pt
-*.pth
-*.safetensors
-*.onnx
+# Databases
+*.db
+*.db-wal
+*.db-shm
+qdrant_storage/
 
-# Java and Spring Boot
-target/
-*.class
-
-# React and Node.js
-node_modules/
-dist/
-build/
+# Environment and secrets
+.env
+.env.*
+.streamlit/secrets.toml
 
 # IDE
-.idea/
 .vscode/
-*.iml
+.idea/
 
-# Operating system
+# Model weights
+*.safetensors
+*.pt
+*.bin
+*.gguf
+
+# OS
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log

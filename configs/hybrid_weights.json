@@ -1,0 +1,9 @@
+{
+    "tfidf_weight": 0.4,
+    "bm25_weight": 0.4,
+    "jaccard_weight": 0.15,
+    "word2vec_weight": 0.0,
+    "transformer_weight": 0.05,
+    "retrieval_k": 200,
+    "rrf_constant": 100
+}
